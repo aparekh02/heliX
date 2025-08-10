@@ -1,6 +1,6 @@
-# Project Manager Agent
+# heliX
 
-An intelligent AI-powered project management system that orchestrates multiple agents to complete complex tasks with automatic error detection, correction, and recovery.
+An intelligent AI-powered project management system that orchestrates multiple agents to complete complex tasks with automatic error detection, correction, and recovery, EVEN FIXING AGENTS THAT ARE REPEATEDLY BUGGING.
 
 ## Features
 
